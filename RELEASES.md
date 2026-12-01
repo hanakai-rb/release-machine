@@ -2,6 +2,7 @@
 
 A history of releases made by Release Machine.
 
+- 2026-12-01 - hanami-view v2.3.2 by @timriley
 - 2026-12-01 - hanami-webconsole v2.3.2 by @timriley
 - 2026-12-01 - hanami-router v2.3.2 by @timriley
 - 2026-12-01 - hanami-controller v2.3.3 by @timriley
