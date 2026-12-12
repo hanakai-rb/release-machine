@@ -2,6 +2,7 @@
 
 A history of releases made by Release Machine.
 
+- 2026-12-12 - dry-logger v1.4.0 by @timriley
 - 2026-12-09 - hanami-router v2.3.3 by @timriley
 - 2026-12-09 - hanami-router v3.0.2 by @timriley
 - 2026-12-01 - hanami-view v2.3.2 by @timriley
