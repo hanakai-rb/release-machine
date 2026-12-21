@@ -2,6 +2,7 @@
 
 A history of releases made by Release Machine.
 
+- 2026-12-21 - hanami-utils v3.1.0 by @timriley
 - 2026-12-21 - dry-system v1.3.1 by @timriley
 - 2026-12-21 - dry-cli v2.0.0 by @timriley
 - 2026-12-15 - dry-configurable v1.4.1 by @timriley
