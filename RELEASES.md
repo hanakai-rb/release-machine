@@ -2,6 +2,7 @@
 
 A history of releases made by Release Machine.
 
+- 2026-12-21 - hanami v3.1.0 by @timriley
 - 2026-12-21 - hanami-webconsole v3.1.0 by @timriley
 - 2026-12-21 - hanami-reloader v3.1.0 by @timriley
 - 2026-12-21 - hanami-rspec v3.1.0 by @timriley
