@@ -2,6 +2,7 @@
 
 A history of releases made by Release Machine.
 
+- 2026-12-21 - hanami-assets v3.1.0 by @timriley
 - 2026-12-21 - hanami-db v3.1.0 by @timriley
 - 2026-12-21 - hanami-assets v3.1.0 by @timriley
 - 2026-12-21 - hanami-action v3.1.0 by @timriley
